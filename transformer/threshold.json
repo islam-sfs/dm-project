@@ -1,0 +1,9 @@
+{
+  "model": "microsoft/codebert-base",
+  "max_len": 384,
+  "threshold": 0.15000000000000002,
+  "test_precision": 0.5127081507449606,
+  "test_recall": 0.9390048154093098,
+  "test_f1": 0.6632653061224489,
+  "test_auc": 0.7190630475124706
+}
